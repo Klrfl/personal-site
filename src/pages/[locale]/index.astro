@@ -46,36 +46,21 @@ const t = useTranslations(locale);
     </h2>
     <p>{t("page.home.contact.p")}</p>
 
-    <form
-      class="contact-form"
-      action="/form-success"
-      method="POST"
-      data-netlify="true">
-      <label for="name">{t("page.home.contact.label-name")}</label>
-      <input type="text" name="name" placeholder="John Doe" required />
+    <ul class="contact-list">
+      <li>
+        <a href="mailto:efraim@munthe.dev" title="my email">
+          efraim [at] munthe [dot] dev
+        </a>
+      </li>
 
-      <label for="email">{t("page.home.contact.label-email")}</label>
-      <input
-        type="email"
-        name="email"
-        placeholder="johndoe420@mail.com"
-        required
-      />
-
-      <label for="message">{t("page.home.contact.label-message")}</label>
-      <textarea
-        id="message"
-        name="message"
-        maxlength="2000"
-        minlength="6"
-        placeholder="Hi!!!"></textarea>
-
-      <div class="cta-container">
-        <CTA isButton primary margin>
-          {t("page.home.contact.send-cta")}
-        </CTA>
-      </div>
-    </form>
+      <li>
+        <a
+          href="https://linkedin.com/in/efraim-munthe"
+          title="my linkedin profile">
+          Efraim Munthe
+        </a>
+      </li>
+    </ul>
   </section>
 </MainLayout>
 
@@ -190,21 +175,15 @@ const t = useTranslations(locale);
     row-gap: 1rem;
   }
 
-  /* contact */
-  .contact-form :is(label, input, textarea) {
-    display: block;
-  }
+  .contact-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: inherit;
 
-  .contact-form label {
-    padding: 1rem 0;
-  }
-
-  .contact-form :is(input, textarea) {
-    width: 100%;
-    padding: 1rem;
-  }
-
-  .contact-form textarea {
-    resize: vertical;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-size: 1.2rem;
   }
 </style>
