@@ -2,7 +2,5 @@
   "source_link": "https://github.com/klrfl/kader-app",
   "alt": "Metschoo library homepage",
   "image": "kader-app.png",
-  "heading": "Kader App",
-  "text": "A little Astro site to keep track of student data",
-  "order": 1
+  "heading": "Kader App"
 }
