@@ -4,6 +4,5 @@
   "image": "metschoo-library-new.png",
   "alt": "Metschoo library homepage",
   "heading": "Metschoo Library",
-  "text": "(WIP) Metschoo Library is a SPA made with Vue and Supabase to manage borrowings in the SMK Metland library.",
-  "order": 10
+  "text": "Metschoo Library is a SPA made with Vue and Supabase to manage borrowings in the SMK Metland library."
 }
