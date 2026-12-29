@@ -50,10 +50,9 @@ const projects = defineCollection({
     source_link: z.string().optional(),
     demo_link: z.string().optional(),
     image: z.string().optional(),
-    order: z.number().positive(),
+    order: z.number().positive().optional(),
     alt: z.string().optional(),
     heading: z.string(),
-    text: z.string(),
   }),
 });
 

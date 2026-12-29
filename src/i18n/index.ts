@@ -38,14 +38,9 @@ export const ui = {
     "page.home.hero.projects": "See what I've made",
     "page.home.hero.contact": "Contact me",
 
-    "page.home.contact.title": "Contact me",
+    "page.home.contact.title": "Say Hello",
     "page.home.contact.p":
-      "You can contact me via email or Discord, but you can message me here directly if you want!",
-
-    "page.home.contact.label-name": "Your name",
-    "page.home.contact.label-email": "Your email",
-    "page.home.contact.label-message": "Your message",
-    "page.home.contact.send-cta": "Send message",
+      "You can get in touch with me via email or LinkedIn!",
 
     "page.blog.title": "Efraim's Blog",
     "page.blog.p":
